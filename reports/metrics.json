@@ -1,0 +1,240 @@
+{
+  "operating_precision_target": 0.2,
+  "models": {
+    "LightGBM": {
+      "threshold": 0.9557537395689337,
+      "valid": {
+        "pr_auc": 0.4648072017432577,
+        "recall_at_precision_10%": 0.7538610038610039,
+        "recall_at_precision_20%": 0.6438223938223938,
+        "recall_at_precision_50%": 0.4584942084942085,
+        "alerts": 3334,
+        "alerts_per_1000": 3.453057986309982,
+        "precision": 0.20005998800239952,
+        "recall": 0.6438223938223938,
+        "tp": 667,
+        "fp": 2667,
+        "fn": 369,
+        "tn": 961818
+      },
+      "test": {
+        "pr_auc": 0.439267186157673,
+        "recall_at_precision_10%": 0.6736401673640168,
+        "recall_at_precision_20%": 0.5753138075313807,
+        "recall_at_precision_50%": 0.42887029288702927,
+        "alerts": 2459,
+        "alerts_per_1000": 2.850062819603425,
+        "precision": 0.21960146400976008,
+        "recall": 0.5648535564853556,
+        "tp": 540,
+        "fp": 1919,
+        "fn": 416,
+        "tn": 859913
+      }
+    },
+    "Logistic regression": {
+      "threshold": 0.9835504480575327,
+      "valid": {
+        "pr_auc": 0.16216557567545134,
+        "recall_at_precision_10%": 0.6428571428571429,
+        "recall_at_precision_20%": 0.3108108108108108,
+        "recall_at_precision_50%": 0.03957528957528957,
+        "alerts": 1604,
+        "alerts_per_1000": 1.6612792471629307,
+        "precision": 0.20074812967581046,
+        "recall": 0.3108108108108108,
+        "tp": 322,
+        "fp": 1282,
+        "fn": 714,
+        "tn": 963203
+      },
+      "test": {
+        "pr_auc": 0.14676349043321624,
+        "recall_at_precision_10%": 0.553347280334728,
+        "recall_at_precision_20%": 0.25523012552301255,
+        "recall_at_precision_50%": 0.02615062761506276,
+        "alerts": 2516,
+        "alerts_per_1000": 2.9161277161944765,
+        "precision": 0.14507154213036566,
+        "recall": 0.3817991631799163,
+        "tp": 365,
+        "fp": 2151,
+        "fn": 591,
+        "tn": 859681
+      }
+    }
+  },
+  "valid": {
+    "rows": 965521,
+    "laundering": 1036,
+    "prevalence": 0.0010729958229805463
+  },
+  "test": {
+    "rows": 862788,
+    "laundering": 956,
+    "prevalence": 0.0011080358094920188
+  },
+  "lgbm_trees": 168,
+  "pattern_link": {
+    "pattern_rows": 3209,
+    "matched": 2554
+  },
+  "pattern_recall_test": [
+    {
+      "Pattern": "GATHER-SCATTER",
+      "Test laundering txns": 127,
+      "LightGBM detected": 110,
+      "LightGBM recall": "86.6%",
+      "Logistic regression detected": 76,
+      "Logistic regression recall": "59.8%",
+      "Attempts in test": 37,
+      "Attempts with >=1 LightGBM alert": 33
+    },
+    {
+      "Pattern": "SCATTER-GATHER",
+      "Test laundering txns": 110,
+      "LightGBM detected": 95,
+      "LightGBM recall": "86.4%",
+      "Logistic regression detected": 71,
+      "Logistic regression recall": "64.5%",
+      "Attempts in test": 22,
+      "Attempts with >=1 LightGBM alert": 19
+    },
+    {
+      "Pattern": "STACK",
+      "Test laundering txns": 84,
+      "LightGBM detected": 71,
+      "LightGBM recall": "84.5%",
+      "Logistic regression detected": 31,
+      "Logistic regression recall": "36.9%",
+      "Attempts in test": 22,
+      "Attempts with >=1 LightGBM alert": 21
+    },
+    {
+      "Pattern": "FAN-OUT",
+      "Test laundering txns": 65,
+      "LightGBM detected": 59,
+      "LightGBM recall": "90.8%",
+      "Logistic regression detected": 40,
+      "Logistic regression recall": "61.5%",
+      "Attempts in test": 20,
+      "Attempts with >=1 LightGBM alert": 18
+    },
+    {
+      "Pattern": "FAN-IN",
+      "Test laundering txns": 57,
+      "LightGBM detected": 48,
+      "LightGBM recall": "84.2%",
+      "Logistic regression detected": 33,
+      "Logistic regression recall": "57.9%",
+      "Attempts in test": 18,
+      "Attempts with >=1 LightGBM alert": 17
+    },
+    {
+      "Pattern": "CYCLE",
+      "Test laundering txns": 55,
+      "LightGBM detected": 45,
+      "LightGBM recall": "81.8%",
+      "Logistic regression detected": 26,
+      "Logistic regression recall": "47.3%",
+      "Attempts in test": 22,
+      "Attempts with >=1 LightGBM alert": 19
+    },
+    {
+      "Pattern": "BIPARTITE",
+      "Test laundering txns": 44,
+      "LightGBM detected": 33,
+      "LightGBM recall": "75.0%",
+      "Logistic regression detected": 13,
+      "Logistic regression recall": "29.5%",
+      "Attempts in test": 16,
+      "Attempts with >=1 LightGBM alert": 11
+    },
+    {
+      "Pattern": "RANDOM",
+      "Test laundering txns": 43,
+      "LightGBM detected": 32,
+      "LightGBM recall": "74.4%",
+      "Logistic regression detected": 17,
+      "Logistic regression recall": "39.5%",
+      "Attempts in test": 17,
+      "Attempts with >=1 LightGBM alert": 14
+    },
+    {
+      "Pattern": "Not in Patterns.txt",
+      "Test laundering txns": 371,
+      "LightGBM detected": 47,
+      "LightGBM recall": "12.7%",
+      "Logistic regression detected": 58,
+      "Logistic regression recall": "15.6%",
+      "Attempts in test": null,
+      "Attempts with >=1 LightGBM alert": null
+    },
+    {
+      "Pattern": "All laundering",
+      "Test laundering txns": 956,
+      "LightGBM detected": 540,
+      "LightGBM recall": "56.5%",
+      "Logistic regression detected": 365,
+      "Logistic regression recall": "38.2%",
+      "Attempts in test": 174,
+      "Attempts with >=1 LightGBM alert": 152
+    }
+  ],
+  "payment_format": [
+    {
+      "Payment format": "ACH",
+      "Train rows": 277040,
+      "Train laundering rate": "0.681%",
+      "Share of train laundering": "85.5%",
+      "Test laundering": 834,
+      "LightGBM detected": 540,
+      "LightGBM alerts": 2458
+    },
+    {
+      "Payment format": "Cheque",
+      "Train rows": 863499,
+      "Train laundering rate": "0.017%",
+      "Share of train laundering": "6.6%",
+      "Test laundering": 60,
+      "LightGBM detected": 0,
+      "LightGBM alerts": 0
+    },
+    {
+      "Payment format": "Credit Card",
+      "Train rows": 623440,
+      "Train laundering rate": "0.016%",
+      "Share of train laundering": "4.4%",
+      "Test laundering": 33,
+      "LightGBM detected": 0,
+      "LightGBM alerts": 0
+    },
+    {
+      "Payment format": "Cash",
+      "Train rows": 228861,
+      "Train laundering rate": "0.02%",
+      "Share of train laundering": "2.0%",
+      "Test laundering": 19,
+      "LightGBM detected": 0,
+      "LightGBM alerts": 0
+    },
+    {
+      "Payment format": "Bitcoin",
+      "Train rows": 61670,
+      "Train laundering rate": "0.052%",
+      "Share of train laundering": "1.4%",
+      "Test laundering": 10,
+      "LightGBM detected": 0,
+      "LightGBM alerts": 1
+    },
+    {
+      "Payment format": "Wire",
+      "Train rows": 79490,
+      "Train laundering rate": "0.0%",
+      "Share of train laundering": "0.0%",
+      "Test laundering": 0,
+      "LightGBM detected": 0,
+      "LightGBM alerts": 0
+    }
+  ]
+}

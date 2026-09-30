@@ -1,0 +1,2866 @@
+[
+  {
+    "rank": 1,
+    "tx_id": 3961342,
+    "score": 0.9986,
+    "transaction": {
+      "time": "2022-09-09 08:30",
+      "format": "ACH",
+      "amount_paid": "11,069.23 US Dollar",
+      "amount_received": "11,069.23 US Dollar",
+      "usd": 11069.23
+    },
+    "sender": {
+      "account": "27241:806069F30",
+      "bank": "Germany Bank #48",
+      "entity": "Sole Proprietorship (80081A690)",
+      "out_24h": "5 txns, USD 42,888.31",
+      "out_7d": "13 txns, USD 72,695.48",
+      "distinct_receivers_before": 3,
+      "recent_outgoing": [
+        {
+          "time": "2022-09-08 17:01",
+          "from": "27241:806069F30",
+          "to": "17861:80E632A00",
+          "amount": "5,528.47 Euro",
+          "usd": "6,478.17",
+          "format": "Cheque"
+        },
+        {
+          "time": "2022-09-08 17:08",
+          "from": "27241:806069F30",
+          "to": "17861:80E632A00",
+          "amount": "830.89 Euro",
+          "usd": "973.62",
+          "format": "Credit Card"
+        },
+        {
+          "time": "2022-09-09 02:30",
+          "from": "27241:806069F30",
+          "to": "14657:80BBE4F50",
+          "amount": "18,524.38 Euro",
+          "usd": "21,706.56",
+          "format": "ACH"
+        },
+        {
+          "time": "2022-09-09 02:56",
+          "from": "27241:806069F30",
+          "to": "14657:80BBE4F50",
+          "amount": "1,627.81 Euro",
+          "usd": "1,907.44",
+          "format": "Wire"
+        },
+        {
+          "time": "2022-09-09 02:58",
+          "from": "27241:806069F30",
+          "to": "14657:80BBE4F50",
+          "amount": "10,089.33 Euro",
+          "usd": "11,822.51",
+          "format": "Cheque"
+        }
+      ]
+    },
+    "receiver": {
+      "account": "29685:80F576BB0",
+      "bank": "The Pine Credit Union",
+      "entity": "Corporation (8003AF3C0)",
+      "in_24h": "13 txns, USD 64,599.04",
+      "in_7d": "40 txns, USD 115,776.06",
+      "distinct_senders_before": 7,
+      "recent_incoming": [
+        {
+          "time": "2022-09-09 00:47",
+          "from": "11642:80E58F320",
+          "to": "29685:80F576BB0",
+          "amount": "7,421.67 US Dollar",
+          "usd": "7,421.67",
+          "format": "ACH"
+        },
+        {
+          "time": "2022-09-09 05:34",
+          "from": "21174:80493B000",
+          "to": "29685:80F576BB0",
+          "amount": "5,837.75 US Dollar",
+          "usd": "5,837.75",
+          "format": "Cheque"
+        },
+        {
+          "time": "2022-09-09 05:37",
+          "from": "21174:80493B000",
+          "to": "29685:80F576BB0",
+          "amount": "1,210.56 US Dollar",
+          "usd": "1,210.56",
+          "format": "ACH"
+        },
+        {
+          "time": "2022-09-09 05:48",
+          "from": "21174:80493B000",
+          "to": "29685:80F576BB0",
+          "amount": "3,011.67 US Dollar",
+          "usd": "3,011.67",
+          "format": "Credit Card"
+        },
+        {
+          "time": "2022-09-09 06:18",
+          "from": "29685:80F576BB0",
+          "to": "29685:80F576BB0",
+          "amount": "16,118.04 US Dollar",
+          "usd": "16,118.04",
+          "format": "ACH"
+        }
+      ]
+    },
+    "first_payment_between_accounts": true,
+    "top_shap": [
+      {
+        "feature": "payment_format",
+        "value": "ACH",
+        "shap": 5.31,
+        "meaning": "Payment format: ACH, Bitcoin, Cash, Cheque, Credit Card, Reinvestment, Wire."
+      },
+      {
+        "feature": "log_amount_usd",
+        "value": "9.31",
+        "shap": 2.06,
+        "meaning": "log(1 + amount paid in USD)."
+      },
+      {
+        "feature": "is_new_counterparty",
+        "value": "1",
+        "shap": 1.53,
+        "meaning": "1 if the sender never paid this receiver before."
+      },
+      {
+        "feature": "receiver_distinct_senders",
+        "value": "7",
+        "shap": 1.31,
+        "meaning": "Distinct accounts that paid the receiver before this transaction (since data start)."
+      },
+      {
+        "feature": "receiver_in_count_1h",
+        "value": "0",
+        "shap": 0.65,
+        "meaning": "Receiver's incoming transactions in the previous 1h."
+      }
+    ],
+    "evaluation_only": {
+      "is_laundering": 1,
+      "pattern": "GATHER-SCATTER",
+      "attempt": 272
+    },
+    "linked_alerts": []
+  },
+  {
+    "rank": 2,
+    "tx_id": 4269461,
+    "score": 0.9985,
+    "transaction": {
+      "time": "2022-09-10 08:44",
+      "format": "ACH",
+      "amount_paid": "48,868.46 Saudi Riyal",
+      "amount_received": "48,868.46 Saudi Riyal",
+      "usd": 13027.77
+    },
+    "sender": {
+      "account": "251264:812D1B280",
+      "bank": "Saudi Arabia Bank #27",
+      "entity": "Sole Proprietorship (800F536F0)",
+      "out_24h": "0 txns, USD 0.00",
+      "out_7d": "1 txns, USD 17,786.68",
+      "distinct_receivers_before": 1,
+      "recent_outgoing": [
+        {
+          "time": "2022-09-04 11:44",
+          "from": "251264:812D1B280",
+          "to": "48308:811ED7DF0",
+          "amount": "66,719.61 Saudi Riyal",
+          "usd": "17,786.68",
+          "format": "ACH"
+        }
+      ]
+    },
+    "receiver": {
+      "account": "148016:811FCA7B0",
+      "bank": "Saudi Arabia Bank #14",
+      "entity": "Partnership (800F2A9C0)",
+      "in_24h": "3 txns, USD 18,941.52",
+      "in_7d": "27 txns, USD 8,065,422.93",
+      "distinct_senders_before": 8,
+      "recent_incoming": [
+        {
+          "time": "2022-09-09 04:36",
+          "from": "148348:811D9ED40",
+          "to": "148016:811FCA7B0",
+          "amount": "5,061.23 Saudi Riyal",
+          "usd": "1,349.27",
+          "format": "Credit Card"
+        },
+        {
+          "time": "2022-09-09 04:44",
+          "from": "148348:811D9ED40",
+          "to": "148016:811FCA7B0",
+          "amount": "5,587.13 Saudi Riyal",
+          "usd": "1,489.46",
+          "format": "Cheque"
+        },
+        {
+          "time": "2022-09-09 20:18",
+          "from": "70:100428A08",
+          "to": "148016:811FCA7B0",
+          "amount": "34,292.85 Saudi Riyal",
+          "usd": "9,142.08",
+          "format": "Credit Card"
+        },
+        {
+          "time": "2022-09-09 20:28",
+          "from": "70:100428A08",
+          "to": "148016:811FCA7B0",
+          "amount": "36,730.69 Saudi Riyal",
+          "usd": "9,791.98",
+          "format": "Cheque"
+        },
+        {
+          "time": "2022-09-10 00:27",
+          "from": "249176:811F483D0",
+          "to": "148016:811FCA7B0",
+          "amount": "27.99 Saudi Riyal",
+          "usd": "7.46",
+          "format": "Credit Card"
+        }
+      ]
+    },
+    "first_payment_between_accounts": true,
+    "top_shap": [
+      {
+        "feature": "payment_format",
+        "value": "ACH",
+        "shap": 4.73,
+        "meaning": "Payment format: ACH, Bitcoin, Cash, Cheque, Credit Card, Reinvestment, Wire."
+      },
+      {
+        "feature": "log_amount_usd",
+        "value": "9.47",
+        "shap": 1.95,
+        "meaning": "log(1 + amount paid in USD)."
+      },
+      {
+        "feature": "is_new_counterparty",
+        "value": "1",
+        "shap": 1.65,
+        "meaning": "1 if the sender never paid this receiver before."
+      },
+      {
+        "feature": "receiver_distinct_senders",
+        "value": "8",
+        "shap": 1.32,
+        "meaning": "Distinct accounts that paid the receiver before this transaction (since data start)."
+      },
+      {
+        "feature": "receiver_in_count_1h",
+        "value": "0",
+        "shap": 0.79,
+        "meaning": "Receiver's incoming transactions in the previous 1h."
+      }
+    ],
+    "evaluation_only": {
+      "is_laundering": 1,
+      "pattern": "CYCLE",
+      "attempt": 292
+    },
+    "linked_alerts": []
+  },
+  {
+    "rank": 3,
+    "tx_id": 3123480,
+    "score": 0.9985,
+    "transaction": {
+      "time": "2022-09-10 15:43",
+      "format": "ACH",
+      "amount_paid": "1,781,903.40 Yen",
+      "amount_received": "1,781,903.40 Yen",
+      "usd": 16906.1
+    },
+    "sender": {
+      "account": "225215:8098DA930",
+      "bank": "Canada Bank #4",
+      "entity": "Sole Proprietorship (800C661B0)",
+      "out_24h": "0 txns, USD 0.00",
+      "out_7d": "1 txns, USD 1,669.57",
+      "distinct_receivers_before": 2,
+      "recent_outgoing": [
+        {
+          "time": "2022-09-01 00:14",
+          "from": "225215:8098DA930",
+          "to": "225215:8098DA930",
+          "amount": "93,674.59 Canadian Dollar",
+          "usd": "71,003.25",
+          "format": "Reinvestment"
+        },
+        {
+          "time": "2022-09-08 10:26",
+          "from": "225215:8098DA930",
+          "to": "125633:8098EF090",
+          "amount": "2,202.67 Canadian Dollar",
+          "usd": "1,669.57",
+          "format": "ACH"
+        }
+      ]
+    },
+    "receiver": {
+      "account": "210261:803B8BFC0",
+      "bank": "Japan Bank #44",
+      "entity": "Partnership (800A77180)",
+      "in_24h": "7 txns, USD 81,415.31",
+      "in_7d": "32 txns, USD 356,128.89",
+      "distinct_senders_before": 10,
+      "recent_incoming": [
+        {
+          "time": "2022-09-10 07:13",
+          "from": "15:80382B300",
+          "to": "210261:803B8BFC0",
+          "amount": "1,374,732.08 Yen",
+          "usd": "13,043.00",
+          "format": "Cheque"
+        },
+        {
+          "time": "2022-09-10 07:15",
+          "from": "15:80382B300",
+          "to": "210261:803B8BFC0",
+          "amount": "1,782,403.66 Yen",
+          "usd": "16,910.85",
+          "format": "ACH"
+        },
+        {
+          "time": "2022-09-10 07:23",
+          "from": "13969:81223EDF0",
+          "to": "210261:803B8BFC0",
+          "amount": "1,552,912.19 Yen",
+          "usd": "14,733.51",
+          "format": "ACH"
+        },
+        {
+          "time": "2022-09-10 11:46",
+          "from": "22164:80236ED50",
+          "to": "210261:803B8BFC0",
+          "amount": "287,826.54 Yen",
+          "usd": "2,730.80",
+          "format": "ACH"
+        },
+        {
+          "time": "2022-09-10 11:46",
+          "from": "22164:80236ED50",
+          "to": "210261:803B8BFC0",
+          "amount": "1,461,046.77 Yen",
+          "usd": "13,861.92",
+          "format": "ACH"
+        }
+      ]
+    },
+    "first_payment_between_accounts": true,
+    "top_shap": [
+      {
+        "feature": "payment_format",
+        "value": "ACH",
+        "shap": 4.68,
+        "meaning": "Payment format: ACH, Bitcoin, Cash, Cheque, Credit Card, Reinvestment, Wire."
+      },
+      {
+        "feature": "log_amount_usd",
+        "value": "9.74",
+        "shap": 2.13,
+        "meaning": "log(1 + amount paid in USD)."
+      },
+      {
+        "feature": "receiver_distinct_senders",
+        "value": "10",
+        "shap": 1.57,
+        "meaning": "Distinct accounts that paid the receiver before this transaction (since data start)."
+      },
+      {
+        "feature": "is_new_counterparty",
+        "value": "1",
+        "shap": 1.51,
+        "meaning": "1 if the sender never paid this receiver before."
+      },
+      {
+        "feature": "receiver_in_count_1h",
+        "value": "0",
+        "shap": 0.76,
+        "meaning": "Receiver's incoming transactions in the previous 1h."
+      }
+    ],
+    "evaluation_only": {
+      "is_laundering": 1,
+      "pattern": "SCATTER-GATHER",
+      "attempt": 212
+    },
+    "linked_alerts": [
+      12
+    ]
+  },
+  {
+    "rank": 4,
+    "tx_id": 4550042,
+    "score": 0.9984,
+    "transaction": {
+      "time": "2022-09-09 17:13",
+      "format": "ACH",
+      "amount_paid": "7,763.47 US Dollar",
+      "amount_received": "7,763.47 US Dollar",
+      "usd": 7763.47
+    },
+    "sender": {
+      "account": "10:80015D1B0",
+      "bank": "National Bank of Laramie",
+      "entity": "Partnership (8009BB5F0)",
+      "out_24h": "2 txns, USD 9,687.11",
+      "out_7d": "11 txns, USD 48,555.66",
+      "distinct_receivers_before": 6,
+      "recent_outgoing": [
+        {
+          "time": "2022-09-07 14:49",
+          "from": "10:80015D1B0",
+          "to": "111631:805A8B2B0",
+          "amount": "7,662.92 US Dollar",
+          "usd": "7,662.92",
+          "format": "Cash"
+        },
+        {
+          "time": "2022-09-08 12:10",
+          "from": "10:80015D1B0",
+          "to": "111631:805A8B2B0",
+          "amount": "2,024.19 US Dollar",
+          "usd": "2,024.19",
+          "format": "Cheque"
+        },
+        {
+          "time": "2022-09-08 12:13",
+          "from": "10:80015D1B0",
+          "to": "111631:805A8B2B0",
+          "amount": "7,662.92 US Dollar",
+          "usd": "7,662.92",
+          "format": "Cash"
+        },
+        {
+          "time": "2022-09-09 12:49",
+          "from": "10:80015D1B0",
+          "to": "111631:805A8B2B0",
+          "amount": "2,024.19 US Dollar",
+          "usd": "2,024.19",
+          "format": "Cheque"
+        },
+        {
+          "time": "2022-09-09 12:49",
+          "from": "10:80015D1B0",
+          "to": "111631:805A8B2B0",
+          "amount": "7,662.92 US Dollar",
+          "usd": "7,662.92",
+          "format": "Cash"
+        }
+      ]
+    },
+    "receiver": {
+      "account": "213952:80794B6F0",
+      "bank": "Savings Bank of Houston",
+      "entity": "Sole Proprietorship (80040D460)",
+      "in_24h": "8 txns, USD 41,733.91",
+      "in_7d": "18 txns, USD 44,663.61",
+      "distinct_senders_before": 7,
+      "recent_incoming": [
+        {
+          "time": "2022-09-09 01:01",
+          "from": "6179:803AC67E0",
+          "to": "213952:80794B6F0",
+          "amount": "104.85 US Dollar",
+          "usd": "104.85",
+          "format": "Cheque"
+        },
+        {
+          "time": "2022-09-09 02:39",
+          "from": "70:100428660",
+          "to": "213952:80794B6F0",
+          "amount": "8,092.00 US Dollar",
+          "usd": "8,092.00",
+          "format": "Credit Card"
+        },
+        {
+          "time": "2022-09-09 02:44",
+          "from": "70:100428660",
+          "to": "213952:80794B6F0",
+          "amount": "2,906.21 US Dollar",
+          "usd": "2,906.21",
+          "format": "Cheque"
+        },
+        {
+          "time": "2022-09-09 11:43",
+          "from": "1490:80056CE80",
+          "to": "213952:80794B6F0",
+          "amount": "16,399.75 US Dollar",
+          "usd": "16,399.75",
+          "format": "ACH"
+        },
+        {
+          "time": "2022-09-09 13:47",
+          "from": "18067:803707DC0",
+          "to": "213952:80794B6F0",
+          "amount": "12,898.83 US Dollar",
+          "usd": "12,898.83",
+          "format": "ACH"
+        }
+      ]
+    },
+    "first_payment_between_accounts": true,
+    "top_shap": [
+      {
+        "feature": "payment_format",
+        "value": "ACH",
+        "shap": 5.27,
+        "meaning": "Payment format: ACH, Bitcoin, Cash, Cheque, Credit Card, Reinvestment, Wire."
+      },
+      {
+        "feature": "log_amount_usd",
+        "value": "8.96",
+        "shap": 1.92,
+        "meaning": "log(1 + amount paid in USD)."
+      },
+      {
+        "feature": "is_new_counterparty",
+        "value": "1",
+        "shap": 1.74,
+        "meaning": "1 if the sender never paid this receiver before."
+      },
+      {
+        "feature": "receiver_distinct_senders",
+        "value": "7",
+        "shap": 1.25,
+        "meaning": "Distinct accounts that paid the receiver before this transaction (since data start)."
+      },
+      {
+        "feature": "receiver_in_count_1h",
+        "value": "0",
+        "shap": 0.72,
+        "meaning": "Receiver's incoming transactions in the previous 1h."
+      }
+    ],
+    "evaluation_only": {
+      "is_laundering": 1,
+      "pattern": "GATHER-SCATTER",
+      "attempt": 305
+    },
+    "linked_alerts": []
+  },
+  {
+    "rank": 5,
+    "tx_id": 3035791,
+    "score": 0.9984,
+    "transaction": {
+      "time": "2022-09-09 18:14",
+      "format": "ACH",
+      "amount_paid": "10,586.64 US Dollar",
+      "amount_received": "10,586.64 US Dollar",
+      "usd": 10586.64
+    },
+    "sender": {
+      "account": "225454:80974CBF0",
+      "bank": "Canada Bank #44",
+      "entity": "Partnership (800CB8720)",
+      "out_24h": "2 txns, USD 2,279.74",
+      "out_7d": "10 txns, USD 11,398.70",
+      "distinct_receivers_before": 2,
+      "recent_outgoing": [
+        {
+          "time": "2022-09-07 00:39",
+          "from": "225454:80974CBF0",
+          "to": "26414:80EABE090",
+          "amount": "338.07 Canadian Dollar",
+          "usd": "256.25",
+          "format": "Wire"
+        },
+        {
+          "time": "2022-09-08 01:41",
+          "from": "225454:80974CBF0",
+          "to": "26414:80EABE090",
+          "amount": "338.07 Canadian Dollar",
+          "usd": "256.25",
+          "format": "Wire"
+        },
+        {
+          "time": "2022-09-08 01:51",
+          "from": "225454:80974CBF0",
+          "to": "26414:80EABE090",
+          "amount": "2,669.59 Canadian Dollar",
+          "usd": "2,023.49",
+          "format": "ACH"
+        },
+        {
+          "time": "2022-09-09 09:33",
+          "from": "225454:80974CBF0",
+          "to": "26414:80EABE090",
+          "amount": "2,669.59 Canadian Dollar",
+          "usd": "2,023.49",
+          "format": "ACH"
+        },
+        {
+          "time": "2022-09-09 09:39",
+          "from": "225454:80974CBF0",
+          "to": "26414:80EABE090",
+          "amount": "338.07 Canadian Dollar",
+          "usd": "256.25",
+          "format": "Wire"
+        }
+      ]
+    },
+    "receiver": {
+      "account": "15085:81121FAB0",
+      "bank": "National Bank of Laramie",
+      "entity": "Sole Proprietorship (8004369E0)",
+      "in_24h": "6 txns, USD 35,732.49",
+      "in_7d": "18 txns, USD 6,821,186.03",
+      "distinct_senders_before": 9,
+      "recent_incoming": [
+        {
+          "time": "2022-09-09 00:16",
+          "from": "138101:80ED28100",
+          "to": "15085:81121FAB0",
+          "amount": "1,600.85 US Dollar",
+          "usd": "1,600.85",
+          "format": "Credit Card"
+        },
+        {
+          "time": "2022-09-09 11:13",
+          "from": "4403:802555EE0",
+          "to": "15085:81121FAB0",
+          "amount": "13,717.10 US Dollar",
+          "usd": "13,717.10",
+          "format": "ACH"
+        },
+        {
+          "time": "2022-09-09 15:58",
+          "from": "222697:8087F4940",
+          "to": "15085:81121FAB0",
+          "amount": "17,049.76 US Dollar",
+          "usd": "17,049.76",
+          "format": "ACH"
+        },
+        {
+          "time": "2022-09-09 16:28",
+          "from": "10:800E9F0B0",
+          "to": "15085:81121FAB0",
+          "amount": "32.37 US Dollar",
+          "usd": "32.37",
+          "format": "ACH"
+        },
+        {
+          "time": "2022-09-09 16:28",
+          "from": "10:800E9F0B0",
+          "to": "15085:81121FAB0",
+          "amount": "498.75 US Dollar",
+          "usd": "498.75",
+          "format": "ACH"
+        }
+      ]
+    },
+    "first_payment_between_accounts": true,
+    "top_shap": [
+      {
+        "feature": "payment_format",
+        "value": "ACH",
+        "shap": 4.98,
+        "meaning": "Payment format: ACH, Bitcoin, Cash, Cheque, Credit Card, Reinvestment, Wire."
+      },
+      {
+        "feature": "log_amount_usd",
+        "value": "9.27",
+        "shap": 2.06,
+        "meaning": "log(1 + amount paid in USD)."
+      },
+      {
+        "feature": "is_new_counterparty",
+        "value": "1",
+        "shap": 1.67,
+        "meaning": "1 if the sender never paid this receiver before."
+      },
+      {
+        "feature": "receiver_distinct_senders",
+        "value": "9",
+        "shap": 1.51,
+        "meaning": "Distinct accounts that paid the receiver before this transaction (since data start)."
+      },
+      {
+        "feature": "receiver_in_count_1h",
+        "value": "0",
+        "shap": 0.76,
+        "meaning": "Receiver's incoming transactions in the previous 1h."
+      }
+    ],
+    "evaluation_only": {
+      "is_laundering": 1,
+      "pattern": "SCATTER-GATHER",
+      "attempt": 204
+    },
+    "linked_alerts": [
+      6,
+      11,
+      14,
+      15,
+      16,
+      19,
+      20
+    ]
+  },
+  {
+    "rank": 6,
+    "tx_id": 3035801,
+    "score": 0.9981,
+    "transaction": {
+      "time": "2022-09-10 09:45",
+      "format": "ACH",
+      "amount_paid": "16,530.28 US Dollar",
+      "amount_received": "16,530.28 US Dollar",
+      "usd": 16530.28
+    },
+    "sender": {
+      "account": "3149:80156DE70",
+      "bank": "Acme Federal Bank",
+      "entity": "Partnership (80023AEA0)",
+      "out_24h": "7 txns, USD 29,327.66",
+      "out_7d": "34 txns, USD 102,421.19",
+      "distinct_receivers_before": 5,
+      "recent_outgoing": [
+        {
+          "time": "2022-09-09 19:38",
+          "from": "3149:80156DE70",
+          "to": "23537:8051BEEA0",
+          "amount": "7,822.04 US Dollar",
+          "usd": "7,822.04",
+          "format": "Cash"
+        },
+        {
+          "time": "2022-09-09 19:52",
+          "from": "3149:80156DE70",
+          "to": "23537:8051BEEA0",
+          "amount": "3,649.84 US Dollar",
+          "usd": "3,649.84",
+          "format": "Cheque"
+        },
+        {
+          "time": "2022-09-09 22:11",
+          "from": "3149:80156DE70",
+          "to": "1411:8035F0020",
+          "amount": "190.80 US Dollar",
+          "usd": "190.80",
+          "format": "Cheque"
+        },
+        {
+          "time": "2022-09-09 22:15",
+          "from": "3149:80156DE70",
+          "to": "1411:8035F0020",
+          "amount": "87.62 US Dollar",
+          "usd": "87.62",
+          "format": "Credit Card"
+        },
+        {
+          "time": "2022-09-09 22:21",
+          "from": "3149:80156DE70",
+          "to": "1411:8035F0020",
+          "amount": "47.26 US Dollar",
+          "usd": "47.26",
+          "format": "Cash"
+        }
+      ]
+    },
+    "receiver": {
+      "account": "15085:81121FAB0",
+      "bank": "National Bank of Laramie",
+      "entity": "Sole Proprietorship (8004369E0)",
+      "in_24h": "10 txns, USD 80,476.13",
+      "in_7d": "24 txns, USD 6,870,364.18",
+      "distinct_senders_before": 13,
+      "recent_incoming": [
+        {
+          "time": "2022-09-09 19:45",
+          "from": "12803:80C815B70",
+          "to": "15085:81121FAB0",
+          "amount": "11,932.17 US Dollar",
+          "usd": "11,932.17",
+          "format": "ACH"
+        },
+        {
+          "time": "2022-09-09 20:06",
+          "from": "70:100428660",
+          "to": "15085:81121FAB0",
+          "amount": "277.43 US Dollar",
+          "usd": "277.43",
+          "format": "Cheque"
+        },
+        {
+          "time": "2022-09-09 20:17",
+          "from": "70:100428660",
+          "to": "15085:81121FAB0",
+          "amount": "381.62 US Dollar",
+          "usd": "381.62",
+          "format": "Credit Card"
+        },
+        {
+          "time": "2022-09-10 05:37",
+          "from": "13327:8021BC810",
+          "to": "15085:81121FAB0",
+          "amount": "9,719.50 US Dollar",
+          "usd": "9,719.50",
+          "format": "ACH"
+        },
+        {
+          "time": "2022-09-10 07:57",
+          "from": "21615:80B0F1830",
+          "to": "15085:81121FAB0",
+          "amount": "16,280.79 US Dollar",
+          "usd": "16,280.79",
+          "format": "ACH"
+        }
+      ]
+    },
+    "first_payment_between_accounts": true,
+    "top_shap": [
+      {
+        "feature": "payment_format",
+        "value": "ACH",
+        "shap": 5.12,
+        "meaning": "Payment format: ACH, Bitcoin, Cash, Cheque, Credit Card, Reinvestment, Wire."
+      },
+      {
+        "feature": "log_amount_usd",
+        "value": "9.71",
+        "shap": 1.98,
+        "meaning": "log(1 + amount paid in USD)."
+      },
+      {
+        "feature": "is_new_counterparty",
+        "value": "1",
+        "shap": 1.78,
+        "meaning": "1 if the sender never paid this receiver before."
+      },
+      {
+        "feature": "receiver_distinct_senders",
+        "value": "13",
+        "shap": 1.37,
+        "meaning": "Distinct accounts that paid the receiver before this transaction (since data start)."
+      },
+      {
+        "feature": "receiver_in_count_1h",
+        "value": "0",
+        "shap": 0.68,
+        "meaning": "Receiver's incoming transactions in the previous 1h."
+      }
+    ],
+    "evaluation_only": {
+      "is_laundering": 1,
+      "pattern": "SCATTER-GATHER",
+      "attempt": 204
+    },
+    "linked_alerts": [
+      5,
+      11,
+      14,
+      15,
+      16,
+      19,
+      20
+    ]
+  },
+  {
+    "rank": 7,
+    "tx_id": 2655557,
+    "score": 0.9981,
+    "transaction": {
+      "time": "2022-09-09 10:44",
+      "format": "ACH",
+      "amount_paid": "13,930.60 Euro",
+      "amount_received": "13,930.60 Euro",
+      "usd": 16323.65
+    },
+    "sender": {
+      "account": "1:80083F9A0",
+      "bank": "Arbor Savings Bank",
+      "entity": "Partnership (800D646C0)",
+      "out_24h": "4 txns, USD 404.40",
+      "out_7d": "12 txns, USD 1,213.20",
+      "distinct_receivers_before": 1,
+      "recent_outgoing": [
+        {
+          "time": "2022-09-07 00:57",
+          "from": "1:80083F9A0",
+          "to": "3698:802C16910",
+          "amount": "71.21 US Dollar",
+          "usd": "71.21",
+          "format": "Credit Card"
+        },
+        {
+          "time": "2022-09-08 21:11",
+          "from": "1:80083F9A0",
+          "to": "3698:802C16910",
+          "amount": "130.99 US Dollar",
+          "usd": "130.99",
+          "format": "Cheque"
+        },
+        {
+          "time": "2022-09-08 21:14",
+          "from": "1:80083F9A0",
+          "to": "3698:802C16910",
+          "amount": "71.21 US Dollar",
+          "usd": "71.21",
+          "format": "Credit Card"
+        },
+        {
+          "time": "2022-09-09 07:13",
+          "from": "1:80083F9A0",
+          "to": "3698:802C16910",
+          "amount": "130.99 US Dollar",
+          "usd": "130.99",
+          "format": "Cheque"
+        },
+        {
+          "time": "2022-09-09 07:25",
+          "from": "1:80083F9A0",
+          "to": "3698:802C16910",
+          "amount": "71.21 US Dollar",
+          "usd": "71.21",
+          "format": "Credit Card"
+        }
+      ]
+    },
+    "receiver": {
+      "account": "21749:801F05EF0",
+      "bank": "Spain Bank #9",
+      "entity": "Sole Proprietorship (8009895D0)",
+      "in_24h": "1 txns, USD 17,748.07",
+      "in_7d": "9 txns, USD 73,847,437.18",
+      "distinct_senders_before": 10,
+      "recent_incoming": [
+        {
+          "time": "2022-09-07 11:57",
+          "from": "11107:800F2EAC0",
+          "to": "21749:801F05EF0",
+          "amount": "62,967,658.51 Euro",
+          "usd": "73,784,460.36",
+          "format": "ACH"
+        },
+        {
+          "time": "2022-09-08 06:41",
+          "from": "23833:801EA4520",
+          "to": "21749:801F05EF0",
+          "amount": "8,739.64 Euro",
+          "usd": "10,240.97",
+          "format": "ACH"
+        },
+        {
+          "time": "2022-09-08 07:20",
+          "from": "10:8001DB9C0",
+          "to": "21749:801F05EF0",
+          "amount": "538.80 Euro",
+          "usd": "631.36",
+          "format": "ACH"
+        },
+        {
+          "time": "2022-09-08 10:15",
+          "from": "1522:800B9C510",
+          "to": "21749:801F05EF0",
+          "amount": "4,158.91 Euro",
+          "usd": "4,873.34",
+          "format": "ACH"
+        },
+        {
+          "time": "2022-09-09 02:04",
+          "from": "2385:801DB71F0",
+          "to": "21749:801F05EF0",
+          "amount": "15,146.20 Euro",
+          "usd": "17,748.07",
+          "format": "ACH"
+        }
+      ]
+    },
+    "first_payment_between_accounts": true,
+    "top_shap": [
+      {
+        "feature": "payment_format",
+        "value": "ACH",
+        "shap": 4.91,
+        "meaning": "Payment format: ACH, Bitcoin, Cash, Cheque, Credit Card, Reinvestment, Wire."
+      },
+      {
+        "feature": "log_amount_usd",
+        "value": "9.70",
+        "shap": 2.33,
+        "meaning": "log(1 + amount paid in USD)."
+      },
+      {
+        "feature": "is_new_counterparty",
+        "value": "1",
+        "shap": 1.82,
+        "meaning": "1 if the sender never paid this receiver before."
+      },
+      {
+        "feature": "receiver_distinct_senders",
+        "value": "10",
+        "shap": 1.3,
+        "meaning": "Distinct accounts that paid the receiver before this transaction (since data start)."
+      },
+      {
+        "feature": "receiver_in_count_1h",
+        "value": "0",
+        "shap": 0.65,
+        "meaning": "Receiver's incoming transactions in the previous 1h."
+      }
+    ],
+    "evaluation_only": {
+      "is_laundering": 1,
+      "pattern": "GATHER-SCATTER",
+      "attempt": 176
+    },
+    "linked_alerts": []
+  },
+  {
+    "rank": 8,
+    "tx_id": 4059240,
+    "score": 0.9981,
+    "transaction": {
+      "time": "2022-09-10 17:30",
+      "format": "ACH",
+      "amount_paid": "8,643.99 US Dollar",
+      "amount_received": "8,643.99 US Dollar",
+      "usd": 8643.99
+    },
+    "sender": {
+      "account": "1665:80107B480",
+      "bank": "Savings Bank of Los Angeles",
+      "entity": "Corporation (8009281F0)",
+      "out_24h": "1 txns, USD 110.70",
+      "out_7d": "12 txns, USD 26,059.29",
+      "distinct_receivers_before": 3,
+      "recent_outgoing": [
+        {
+          "time": "2022-09-07 20:02",
+          "from": "1665:80107B480",
+          "to": "23691:802186980",
+          "amount": "94.47 Euro",
+          "usd": "110.70",
+          "format": "Cheque"
+        },
+        {
+          "time": "2022-09-08 01:37",
+          "from": "1665:80107B480",
+          "to": "23691:802186980",
+          "amount": "94.47 Euro",
+          "usd": "110.70",
+          "format": "Cheque"
+        },
+        {
+          "time": "2022-09-08 22:44",
+          "from": "1665:80107B480",
+          "to": "3881:801FDF670",
+          "amount": "3,612.03 Euro",
+          "usd": "4,232.52",
+          "format": "Cheque"
+        },
+        {
+          "time": "2022-09-09 16:42",
+          "from": "1665:80107B480",
+          "to": "3881:801FDF670",
+          "amount": "3,612.03 Euro",
+          "usd": "4,232.52",
+          "format": "Cheque"
+        },
+        {
+          "time": "2022-09-09 20:46",
+          "from": "1665:80107B480",
+          "to": "23691:802186980",
+          "amount": "94.47 Euro",
+          "usd": "110.70",
+          "format": "Cheque"
+        }
+      ]
+    },
+    "receiver": {
+      "account": "14804:806698470",
+      "bank": "Spruce Savings Bank",
+      "entity": "Sole Proprietorship (800429CA0)",
+      "in_24h": "2 txns, USD 14,138.85",
+      "in_7d": "10 txns, USD 40,175.86",
+      "distinct_senders_before": 8,
+      "recent_incoming": [
+        {
+          "time": "2022-09-08 15:57",
+          "from": "13264:803C16F80",
+          "to": "14804:806698470",
+          "amount": "10,073.50 US Dollar",
+          "usd": "10,073.50",
+          "format": "ACH"
+        },
+        {
+          "time": "2022-09-09 04:32",
+          "from": "26024:802FAC210",
+          "to": "14804:806698470",
+          "amount": "277.75 US Dollar",
+          "usd": "277.75",
+          "format": "Cheque"
+        },
+        {
+          "time": "2022-09-09 11:29",
+          "from": "15:80422D430",
+          "to": "14804:806698470",
+          "amount": "14,297.01 US Dollar",
+          "usd": "14,297.01",
+          "format": "ACH"
+        },
+        {
+          "time": "2022-09-10 03:01",
+          "from": "26024:802FAC210",
+          "to": "14804:806698470",
+          "amount": "277.75 US Dollar",
+          "usd": "277.75",
+          "format": "Cheque"
+        },
+        {
+          "time": "2022-09-10 13:10",
+          "from": "235509:80CE8C910",
+          "to": "14804:806698470",
+          "amount": "13,861.10 US Dollar",
+          "usd": "13,861.10",
+          "format": "ACH"
+        }
+      ]
+    },
+    "first_payment_between_accounts": true,
+    "top_shap": [
+      {
+        "feature": "payment_format",
+        "value": "ACH",
+        "shap": 5.14,
+        "meaning": "Payment format: ACH, Bitcoin, Cash, Cheque, Credit Card, Reinvestment, Wire."
+      },
+      {
+        "feature": "log_amount_usd",
+        "value": "9.06",
+        "shap": 2.11,
+        "meaning": "log(1 + amount paid in USD)."
+      },
+      {
+        "feature": "is_new_counterparty",
+        "value": "1",
+        "shap": 1.69,
+        "meaning": "1 if the sender never paid this receiver before."
+      },
+      {
+        "feature": "receiver_distinct_senders",
+        "value": "8",
+        "shap": 1.04,
+        "meaning": "Distinct accounts that paid the receiver before this transaction (since data start)."
+      },
+      {
+        "feature": "receiver_in_count_1h",
+        "value": "0",
+        "shap": 0.56,
+        "meaning": "Receiver's incoming transactions in the previous 1h."
+      }
+    ],
+    "evaluation_only": {
+      "is_laundering": 1,
+      "pattern": "GATHER-SCATTER",
+      "attempt": 280
+    },
+    "linked_alerts": []
+  },
+  {
+    "rank": 9,
+    "tx_id": 4421687,
+    "score": 0.998,
+    "transaction": {
+      "time": "2022-09-09 17:29",
+      "format": "ACH",
+      "amount_paid": "14,983.77 US Dollar",
+      "amount_received": "14,983.77 US Dollar",
+      "usd": 14983.77
+    },
+    "sender": {
+      "account": "20:8010CDC50",
+      "bank": "China Bank #6",
+      "entity": "Partnership (80095D270)",
+      "out_24h": "3 txns, USD 15,029.04",
+      "out_7d": "3 txns, USD 15,029.04",
+      "distinct_receivers_before": 3,
+      "recent_outgoing": [
+        {
+          "time": "2022-09-01 00:25",
+          "from": "20:8010CDC50",
+          "to": "20:8010CDC50",
+          "amount": "10.73 Euro",
+          "usd": "12.57",
+          "format": "Reinvestment"
+        },
+        {
+          "time": "2022-09-01 23:03",
+          "from": "20:8010CDC50",
+          "to": "20:8010CDC50",
+          "amount": "714.82 Euro",
+          "usd": "837.61",
+          "format": "Reinvestment"
+        },
+        {
+          "time": "2022-09-09 07:08",
+          "from": "20:8010CDC50",
+          "to": "20:8010CDC50",
+          "amount": "3,256.75 Euro",
+          "usd": "3,816.21",
+          "format": "ACH"
+        },
+        {
+          "time": "2022-09-09 07:08",
+          "from": "20:8010CDC50",
+          "to": "1292:80064D1E0",
+          "amount": "3,816.20 US Dollar",
+          "usd": "3,816.20",
+          "format": "ACH"
+        },
+        {
+          "time": "2022-09-09 09:23",
+          "from": "20:8010CDC50",
+          "to": "3045:8016E89F0",
+          "amount": "6,312.29 Euro",
+          "usd": "7,396.64",
+          "format": "ACH"
+        }
+      ]
+    },
+    "receiver": {
+      "account": "1:8003E2FB0",
+      "bank": "Arbor Savings Bank",
+      "entity": "Partnership (800078740)",
+      "in_24h": "0 txns, USD 0.00",
+      "in_7d": "13 txns, USD 94,654.83",
+      "distinct_senders_before": 7,
+      "recent_incoming": [
+        {
+          "time": "2022-09-07 00:12",
+          "from": "13145:80979AF40",
+          "to": "1:8003E2FB0",
+          "amount": "0.79 US Dollar",
+          "usd": "0.79",
+          "format": "Credit Card"
+        },
+        {
+          "time": "2022-09-07 23:08",
+          "from": "220:80025FDF0",
+          "to": "1:8003E2FB0",
+          "amount": "4,593.31 US Dollar",
+          "usd": "4,593.31",
+          "format": "Credit Card"
+        },
+        {
+          "time": "2022-09-07 23:14",
+          "from": "220:80025FDF0",
+          "to": "1:8003E2FB0",
+          "amount": "13,420.60 US Dollar",
+          "usd": "13,420.60",
+          "format": "Cheque"
+        },
+        {
+          "time": "2022-09-08 15:19",
+          "from": "220:80025FDF0",
+          "to": "1:8003E2FB0",
+          "amount": "13,420.60 US Dollar",
+          "usd": "13,420.60",
+          "format": "Cheque"
+        },
+        {
+          "time": "2022-09-08 15:21",
+          "from": "220:80025FDF0",
+          "to": "1:8003E2FB0",
+          "amount": "4,593.31 US Dollar",
+          "usd": "4,593.31",
+          "format": "Credit Card"
+        }
+      ]
+    },
+    "first_payment_between_accounts": true,
+    "top_shap": [
+      {
+        "feature": "payment_format",
+        "value": "ACH",
+        "shap": 4.97,
+        "meaning": "Payment format: ACH, Bitcoin, Cash, Cheque, Credit Card, Reinvestment, Wire."
+      },
+      {
+        "feature": "log_amount_usd",
+        "value": "9.61",
+        "shap": 2.02,
+        "meaning": "log(1 + amount paid in USD)."
+      },
+      {
+        "feature": "is_new_counterparty",
+        "value": "1",
+        "shap": 2.01,
+        "meaning": "1 if the sender never paid this receiver before."
+      },
+      {
+        "feature": "receiver_distinct_senders",
+        "value": "7",
+        "shap": 1.08,
+        "meaning": "Distinct accounts that paid the receiver before this transaction (since data start)."
+      },
+      {
+        "feature": "receiver_in_count_1h",
+        "value": "0",
+        "shap": 0.73,
+        "meaning": "Receiver's incoming transactions in the previous 1h."
+      }
+    ],
+    "evaluation_only": {
+      "is_laundering": 1,
+      "pattern": "SCATTER-GATHER",
+      "attempt": 298
+    },
+    "linked_alerts": []
+  },
+  {
+    "rank": 10,
+    "tx_id": 4449061,
+    "score": 0.9979,
+    "transaction": {
+      "time": "2022-09-10 12:41",
+      "format": "ACH",
+      "amount_paid": "230,001.33 Mexican Peso",
+      "amount_received": "230,001.33 Mexican Peso",
+      "usd": 10878.32
+    },
+    "sender": {
+      "account": "1547:800526550",
+      "bank": "Italy Bank #49",
+      "entity": "Sole Proprietorship (80065A620)",
+      "out_24h": "0 txns, USD 0.00",
+      "out_7d": "1 txns, USD 2,996.41",
+      "distinct_receivers_before": 1,
+      "recent_outgoing": [
+        {
+          "time": "2022-09-02 15:04",
+          "from": "1547:800526550",
+          "to": "21387:800943690",
+          "amount": "2,557.14 Euro",
+          "usd": "2,996.41",
+          "format": "Cheque"
+        },
+        {
+          "time": "2022-09-09 04:57",
+          "from": "1547:800526550",
+          "to": "21387:800943690",
+          "amount": "2,557.14 Euro",
+          "usd": "2,996.41",
+          "format": "Cheque"
+        }
+      ]
+    },
+    "receiver": {
+      "account": "28:8000B8AB0",
+      "bank": "Australia Bank #0",
+      "entity": "Partnership (800D3F6A0)",
+      "in_24h": "8 txns, USD 1,004,402.01",
+      "in_7d": "30 txns, USD 4,873,633.16",
+      "distinct_senders_before": 6,
+      "recent_incoming": [
+        {
+          "time": "2022-09-09 17:19",
+          "from": "28:8000B8AB0",
+          "to": "28:8000B8AB0",
+          "amount": "514,652.85 Mexican Peso",
+          "usd": "24,341.41",
+          "format": "Credit Card"
+        },
+        {
+          "time": "2022-09-09 17:26",
+          "from": "28:8000B8AB0",
+          "to": "28:8000B8AB0",
+          "amount": "4,331,903.30 Mexican Peso",
+          "usd": "204,884.96",
+          "format": "Wire"
+        },
+        {
+          "time": "2022-09-09 21:43",
+          "from": "28:8000B8AB0",
+          "to": "28:8000B8AB0",
+          "amount": "98,901.32 Mexican Peso",
+          "usd": "4,677.71",
+          "format": "Credit Card"
+        },
+        {
+          "time": "2022-09-09 21:58",
+          "from": "28:8000B8AB0",
+          "to": "28:8000B8AB0",
+          "amount": "28,161.05 Mexican Peso",
+          "usd": "1,331.93",
+          "format": "Cheque"
+        },
+        {
+          "time": "2022-09-09 23:16",
+          "from": "1601:80033AD80",
+          "to": "28:8000B8AB0",
+          "amount": "413,732.16 Mexican Peso",
+          "usd": "19,568.19",
+          "format": "ACH"
+        }
+      ]
+    },
+    "first_payment_between_accounts": true,
+    "top_shap": [
+      {
+        "feature": "payment_format",
+        "value": "ACH",
+        "shap": 4.62,
+        "meaning": "Payment format: ACH, Bitcoin, Cash, Cheque, Credit Card, Reinvestment, Wire."
+      },
+      {
+        "feature": "log_amount_usd",
+        "value": "9.29",
+        "shap": 2.22,
+        "meaning": "log(1 + amount paid in USD)."
+      },
+      {
+        "feature": "is_new_counterparty",
+        "value": "1",
+        "shap": 1.54,
+        "meaning": "1 if the sender never paid this receiver before."
+      },
+      {
+        "feature": "receiver_distinct_senders",
+        "value": "6",
+        "shap": 1.18,
+        "meaning": "Distinct accounts that paid the receiver before this transaction (since data start)."
+      },
+      {
+        "feature": "receiver_in_count_1h",
+        "value": "0",
+        "shap": 0.78,
+        "meaning": "Receiver's incoming transactions in the previous 1h."
+      }
+    ],
+    "evaluation_only": {
+      "is_laundering": 1,
+      "pattern": "GATHER-SCATTER",
+      "attempt": 299
+    },
+    "linked_alerts": []
+  },
+  {
+    "rank": 11,
+    "tx_id": 3035793,
+    "score": 0.9979,
+    "transaction": {
+      "time": "2022-09-09 19:45",
+      "format": "ACH",
+      "amount_paid": "11,932.17 US Dollar",
+      "amount_received": "11,932.17 US Dollar",
+      "usd": 11932.17
+    },
+    "sender": {
+      "account": "12803:80C815B70",
+      "bank": "National Bank of Milford",
+      "entity": "Partnership (800AD4A40)",
+      "out_24h": "0 txns, USD 0.00",
+      "out_7d": "0 txns, USD 0.00",
+      "distinct_receivers_before": 1,
+      "recent_outgoing": [
+        {
+          "time": "2022-09-01 00:24",
+          "from": "12803:80C815B70",
+          "to": "12803:80C815B70",
+          "amount": "278.20 US Dollar",
+          "usd": "278.20",
+          "format": "Reinvestment"
+        },
+        {
+          "time": "2022-09-01 03:39",
+          "from": "12803:80C815B70",
+          "to": "12803:80C815B70",
+          "amount": "22.97 US Dollar",
+          "usd": "22.97",
+          "format": "Reinvestment"
+        }
+      ]
+    },
+    "receiver": {
+      "account": "15085:81121FAB0",
+      "bank": "National Bank of Laramie",
+      "entity": "Sole Proprietorship (8004369E0)",
+      "in_24h": "7 txns, USD 46,319.13",
+      "in_7d": "19 txns, USD 6,831,772.67",
+      "distinct_senders_before": 10,
+      "recent_incoming": [
+        {
+          "time": "2022-09-09 11:13",
+          "from": "4403:802555EE0",
+          "to": "15085:81121FAB0",
+          "amount": "13,717.10 US Dollar",
+          "usd": "13,717.10",
+          "format": "ACH"
+        },
+        {
+          "time": "2022-09-09 15:58",
+          "from": "222697:8087F4940",
+          "to": "15085:81121FAB0",
+          "amount": "17,049.76 US Dollar",
+          "usd": "17,049.76",
+          "format": "ACH"
+        },
+        {
+          "time": "2022-09-09 16:28",
+          "from": "10:800E9F0B0",
+          "to": "15085:81121FAB0",
+          "amount": "32.37 US Dollar",
+          "usd": "32.37",
+          "format": "ACH"
+        },
+        {
+          "time": "2022-09-09 16:28",
+          "from": "10:800E9F0B0",
+          "to": "15085:81121FAB0",
+          "amount": "498.75 US Dollar",
+          "usd": "498.75",
+          "format": "ACH"
+        },
+        {
+          "time": "2022-09-09 18:14",
+          "from": "225454:80974CBF0",
+          "to": "15085:81121FAB0",
+          "amount": "10,586.64 US Dollar",
+          "usd": "10,586.64",
+          "format": "ACH"
+        }
+      ]
+    },
+    "first_payment_between_accounts": true,
+    "top_shap": [
+      {
+        "feature": "payment_format",
+        "value": "ACH",
+        "shap": 4.67,
+        "meaning": "Payment format: ACH, Bitcoin, Cash, Cheque, Credit Card, Reinvestment, Wire."
+      },
+      {
+        "feature": "log_amount_usd",
+        "value": "9.39",
+        "shap": 2.4,
+        "meaning": "log(1 + amount paid in USD)."
+      },
+      {
+        "feature": "is_new_counterparty",
+        "value": "1",
+        "shap": 1.5,
+        "meaning": "1 if the sender never paid this receiver before."
+      },
+      {
+        "feature": "receiver_distinct_senders",
+        "value": "10",
+        "shap": 1.38,
+        "meaning": "Distinct accounts that paid the receiver before this transaction (since data start)."
+      },
+      {
+        "feature": "receiver_in_count_1h",
+        "value": "0",
+        "shap": 0.6,
+        "meaning": "Receiver's incoming transactions in the previous 1h."
+      }
+    ],
+    "evaluation_only": {
+      "is_laundering": 1,
+      "pattern": "SCATTER-GATHER",
+      "attempt": 204
+    },
+    "linked_alerts": [
+      5,
+      6,
+      14,
+      15,
+      16,
+      19,
+      20
+    ]
+  },
+  {
+    "rank": 12,
+    "tx_id": 3123466,
+    "score": 0.9979,
+    "transaction": {
+      "time": "2022-09-10 01:43",
+      "format": "ACH",
+      "amount_paid": "1,671,193.57 Yen",
+      "amount_received": "1,671,193.57 Yen",
+      "usd": 15855.73
+    },
+    "sender": {
+      "account": "1:800340470",
+      "bank": "Arbor Savings Bank",
+      "entity": "Sole Proprietorship (800A31E20)",
+      "out_24h": "0 txns, USD 0.00",
+      "out_7d": "0 txns, USD 0.00",
+      "distinct_receivers_before": 1,
+      "recent_outgoing": [
+        {
+          "time": "2022-09-01 22:09",
+          "from": "1:800340470",
+          "to": "1:800340470",
+          "amount": "9,969.20 US Dollar",
+          "usd": "9,969.20",
+          "format": "Reinvestment"
+        }
+      ]
+    },
+    "receiver": {
+      "account": "210261:803B8BFC0",
+      "bank": "Japan Bank #44",
+      "entity": "Partnership (800A77180)",
+      "in_24h": "6 txns, USD 59,050.54",
+      "in_7d": "25 txns, USD 274,713.58",
+      "distinct_senders_before": 7,
+      "recent_incoming": [
+        {
+          "time": "2022-09-09 13:08",
+          "from": "12797:80D955860",
+          "to": "210261:803B8BFC0",
+          "amount": "1,357,453.18 Yen",
+          "usd": "12,879.06",
+          "format": "ACH"
+        },
+        {
+          "time": "2022-09-09 14:32",
+          "from": "15:80382B300",
+          "to": "210261:803B8BFC0",
+          "amount": "451,059.34 Yen",
+          "usd": "4,279.50",
+          "format": "Credit Card"
+        },
+        {
+          "time": "2022-09-09 14:43",
+          "from": "15:80382B300",
+          "to": "210261:803B8BFC0",
+          "amount": "1,374,732.08 Yen",
+          "usd": "13,043.00",
+          "format": "Cheque"
+        },
+        {
+          "time": "2022-09-09 14:44",
+          "from": "15:80382B300",
+          "to": "210261:803B8BFC0",
+          "amount": "1,782,403.66 Yen",
+          "usd": "16,910.85",
+          "format": "ACH"
+        },
+        {
+          "time": "2022-09-09 14:59",
+          "from": "214615:80D634110",
+          "to": "210261:803B8BFC0",
+          "amount": "1,118,595.75 Yen",
+          "usd": "10,612.86",
+          "format": "ACH"
+        }
+      ]
+    },
+    "first_payment_between_accounts": true,
+    "top_shap": [
+      {
+        "feature": "payment_format",
+        "value": "ACH",
+        "shap": 4.67,
+        "meaning": "Payment format: ACH, Bitcoin, Cash, Cheque, Credit Card, Reinvestment, Wire."
+      },
+      {
+        "feature": "log_amount_usd",
+        "value": "9.67",
+        "shap": 2.43,
+        "meaning": "log(1 + amount paid in USD)."
+      },
+      {
+        "feature": "is_new_counterparty",
+        "value": "1",
+        "shap": 1.49,
+        "meaning": "1 if the sender never paid this receiver before."
+      },
+      {
+        "feature": "receiver_distinct_senders",
+        "value": "7",
+        "shap": 1.35,
+        "meaning": "Distinct accounts that paid the receiver before this transaction (since data start)."
+      },
+      {
+        "feature": "receiver_in_count_7d",
+        "value": "25",
+        "shap": 0.6,
+        "meaning": "Receiver's incoming transactions in the previous 7d."
+      }
+    ],
+    "evaluation_only": {
+      "is_laundering": 1,
+      "pattern": "SCATTER-GATHER",
+      "attempt": 212
+    },
+    "linked_alerts": [
+      3
+    ]
+  },
+  {
+    "rank": 13,
+    "tx_id": 4269459,
+    "score": 0.9978,
+    "transaction": {
+      "time": "2022-09-09 19:06",
+      "format": "ACH",
+      "amount_paid": "48,126.43 Saudi Riyal",
+      "amount_received": "48,126.43 Saudi Riyal",
+      "usd": 12829.95
+    },
+    "sender": {
+      "account": "119:81235E8B0",
+      "bank": "Israel Bank #6",
+      "entity": "Sole Proprietorship (800F23F60)",
+      "out_24h": "0 txns, USD 0.00",
+      "out_7d": "2 txns, USD 9,435.59",
+      "distinct_receivers_before": 3,
+      "recent_outgoing": [
+        {
+          "time": "2022-09-01 04:05",
+          "from": "119:81235E8B0",
+          "to": "119:81235E8B0",
+          "amount": "783,212.33 Saudi Riyal",
+          "usd": "208,795.38",
+          "format": "Reinvestment"
+        },
+        {
+          "time": "2022-09-01 10:45",
+          "from": "119:81235E8B0",
+          "to": "119:81235E8B0",
+          "amount": "53.70 Saudi Riyal",
+          "usd": "14.32",
+          "format": "Reinvestment"
+        },
+        {
+          "time": "2022-09-04 16:42",
+          "from": "119:81235E8B0",
+          "to": "148389:811EDAA30",
+          "amount": "26,581.41 Saudi Riyal",
+          "usd": "7,086.30",
+          "format": "ACH"
+        },
+        {
+          "time": "2022-09-06 17:54",
+          "from": "119:81235E8B0",
+          "to": "249176:81235EC40",
+          "amount": "8,812.42 Saudi Riyal",
+          "usd": "2,349.29",
+          "format": "ACH"
+        }
+      ]
+    },
+    "receiver": {
+      "account": "118:811A67510",
+      "bank": "Switzerland Bank #8",
+      "entity": "Partnership (800F1BC50)",
+      "in_24h": "6 txns, USD 11,126.87",
+      "in_7d": "22 txns, USD 10,427,319.75",
+      "distinct_senders_before": 5,
+      "recent_incoming": [
+        {
+          "time": "2022-09-08 20:49",
+          "from": "118:8000D9880",
+          "to": "118:811A67510",
+          "amount": "11,330.72 Saudi Riyal",
+          "usd": "3,020.64",
+          "format": "Credit Card"
+        },
+        {
+          "time": "2022-09-09 03:42",
+          "from": "118:8000D9880",
+          "to": "118:811A67510",
+          "amount": "11,330.72 Saudi Riyal",
+          "usd": "3,020.64",
+          "format": "Credit Card"
+        },
+        {
+          "time": "2022-09-09 03:57",
+          "from": "118:8000D9880",
+          "to": "118:811A67510",
+          "amount": "8,804.78 Saudi Riyal",
+          "usd": "2,347.25",
+          "format": "Cheque"
+        },
+        {
+          "time": "2022-09-09 09:44",
+          "from": "119:8000DC420",
+          "to": "118:811A67510",
+          "amount": "555.69 Saudi Riyal",
+          "usd": "148.14",
+          "format": "Cheque"
+        },
+        {
+          "time": "2022-09-09 09:50",
+          "from": "119:8000DC420",
+          "to": "118:811A67510",
+          "amount": "911.31 Saudi Riyal",
+          "usd": "242.94",
+          "format": "Credit Card"
+        }
+      ]
+    },
+    "first_payment_between_accounts": true,
+    "top_shap": [
+      {
+        "feature": "payment_format",
+        "value": "ACH",
+        "shap": 4.77,
+        "meaning": "Payment format: ACH, Bitcoin, Cash, Cheque, Credit Card, Reinvestment, Wire."
+      },
+      {
+        "feature": "log_amount_usd",
+        "value": "9.46",
+        "shap": 2.18,
+        "meaning": "log(1 + amount paid in USD)."
+      },
+      {
+        "feature": "is_new_counterparty",
+        "value": "1",
+        "shap": 1.65,
+        "meaning": "1 if the sender never paid this receiver before."
+      },
+      {
+        "feature": "receiver_distinct_senders",
+        "value": "5",
+        "shap": 0.76,
+        "meaning": "Distinct accounts that paid the receiver before this transaction (since data start)."
+      },
+      {
+        "feature": "receiver_in_count_1h",
+        "value": "0",
+        "shap": 0.73,
+        "meaning": "Receiver's incoming transactions in the previous 1h."
+      }
+    ],
+    "evaluation_only": {
+      "is_laundering": 1,
+      "pattern": "CYCLE",
+      "attempt": 292
+    },
+    "linked_alerts": []
+  },
+  {
+    "rank": 14,
+    "tx_id": 3035784,
+    "score": 0.9978,
+    "transaction": {
+      "time": "2022-09-09 15:58",
+      "format": "ACH",
+      "amount_paid": "17,049.76 US Dollar",
+      "amount_received": "17,049.76 US Dollar",
+      "usd": 17049.76
+    },
+    "sender": {
+      "account": "222697:8087F4940",
+      "bank": "UK Bank #52",
+      "entity": "Sole Proprietorship (800C224D0)",
+      "out_24h": "0 txns, USD 0.00",
+      "out_7d": "0 txns, USD 0.00",
+      "distinct_receivers_before": 1,
+      "recent_outgoing": [
+        {
+          "time": "2022-09-01 21:41",
+          "from": "222697:8087F4940",
+          "to": "222697:8087F4940",
+          "amount": "507.62 UK Pound",
+          "usd": "655.67",
+          "format": "Reinvestment"
+        }
+      ]
+    },
+    "receiver": {
+      "account": "15085:81121FAB0",
+      "bank": "National Bank of Laramie",
+      "entity": "Sole Proprietorship (8004369E0)",
+      "in_24h": "5 txns, USD 22,586.12",
+      "in_7d": "17 txns, USD 6,808,039.66",
+      "distinct_senders_before": 7,
+      "recent_incoming": [
+        {
+          "time": "2022-09-08 17:18",
+          "from": "138101:80ED28100",
+          "to": "15085:81121FAB0",
+          "amount": "1,600.85 US Dollar",
+          "usd": "1,600.85",
+          "format": "Credit Card"
+        },
+        {
+          "time": "2022-09-08 17:20",
+          "from": "138101:80ED28100",
+          "to": "15085:81121FAB0",
+          "amount": "2,833.66 US Dollar",
+          "usd": "2,833.66",
+          "format": "Cheque"
+        },
+        {
+          "time": "2022-09-09 00:04",
+          "from": "138101:80ED28100",
+          "to": "15085:81121FAB0",
+          "amount": "2,833.66 US Dollar",
+          "usd": "2,833.66",
+          "format": "Cheque"
+        },
+        {
+          "time": "2022-09-09 00:16",
+          "from": "138101:80ED28100",
+          "to": "15085:81121FAB0",
+          "amount": "1,600.85 US Dollar",
+          "usd": "1,600.85",
+          "format": "Credit Card"
+        },
+        {
+          "time": "2022-09-09 11:13",
+          "from": "4403:802555EE0",
+          "to": "15085:81121FAB0",
+          "amount": "13,717.10 US Dollar",
+          "usd": "13,717.10",
+          "format": "ACH"
+        }
+      ]
+    },
+    "first_payment_between_accounts": true,
+    "top_shap": [
+      {
+        "feature": "payment_format",
+        "value": "ACH",
+        "shap": 4.73,
+        "meaning": "Payment format: ACH, Bitcoin, Cash, Cheque, Credit Card, Reinvestment, Wire."
+      },
+      {
+        "feature": "log_amount_usd",
+        "value": "9.74",
+        "shap": 2.39,
+        "meaning": "log(1 + amount paid in USD)."
+      },
+      {
+        "feature": "is_new_counterparty",
+        "value": "1",
+        "shap": 1.51,
+        "meaning": "1 if the sender never paid this receiver before."
+      },
+      {
+        "feature": "receiver_distinct_senders",
+        "value": "7",
+        "shap": 1.35,
+        "meaning": "Distinct accounts that paid the receiver before this transaction (since data start)."
+      },
+      {
+        "feature": "receiver_in_count_1h",
+        "value": "0",
+        "shap": 0.6,
+        "meaning": "Receiver's incoming transactions in the previous 1h."
+      }
+    ],
+    "evaluation_only": {
+      "is_laundering": 1,
+      "pattern": "SCATTER-GATHER",
+      "attempt": 204
+    },
+    "linked_alerts": [
+      5,
+      6,
+      11,
+      15,
+      16,
+      19,
+      20
+    ]
+  },
+  {
+    "rank": 15,
+    "tx_id": 3035795,
+    "score": 0.9977,
+    "transaction": {
+      "time": "2022-09-10 05:37",
+      "format": "ACH",
+      "amount_paid": "9,719.50 US Dollar",
+      "amount_received": "9,719.50 US Dollar",
+      "usd": 9719.5
+    },
+    "sender": {
+      "account": "13327:8021BC810",
+      "bank": "Hilltop Community Bank",
+      "entity": "Corporation (800252080)",
+      "out_24h": "3 txns, USD 3,412,876.52",
+      "out_7d": "38 txns, USD 23,743,062.57",
+      "distinct_receivers_before": 4,
+      "recent_outgoing": [
+        {
+          "time": "2022-09-09 04:48",
+          "from": "13327:8021BC810",
+          "to": "10:805B891B0",
+          "amount": "5,046.78 US Dollar",
+          "usd": "5,046.78",
+          "format": "ACH"
+        },
+        {
+          "time": "2022-09-09 05:30",
+          "from": "13327:8021BC810",
+          "to": "233168:80C13AAD0",
+          "amount": "878,762.43 US Dollar",
+          "usd": "878,762.43",
+          "format": "ACH"
+        },
+        {
+          "time": "2022-09-09 05:40",
+          "from": "13327:8021BC810",
+          "to": "233168:80C13AAD0",
+          "amount": "2,320,579.13 US Dollar",
+          "usd": "2,320,579.13",
+          "format": "Cheque"
+        },
+        {
+          "time": "2022-09-09 16:33",
+          "from": "13327:8021BC810",
+          "to": "1467:80F637E80",
+          "amount": "775,290.88 US Dollar",
+          "usd": "775,290.88",
+          "format": "Cash"
+        },
+        {
+          "time": "2022-09-09 16:59",
+          "from": "13327:8021BC810",
+          "to": "1467:80F637E80",
+          "amount": "317,006.51 US Dollar",
+          "usd": "317,006.51",
+          "format": "Cheque"
+        }
+      ]
+    },
+    "receiver": {
+      "account": "15085:81121FAB0",
+      "bank": "National Bank of Laramie",
+      "entity": "Sole Proprietorship (8004369E0)",
+      "in_24h": "8 txns, USD 54,475.84",
+      "in_7d": "22 txns, USD 6,844,363.89",
+      "distinct_senders_before": 11,
+      "recent_incoming": [
+        {
+          "time": "2022-09-09 16:28",
+          "from": "10:800E9F0B0",
+          "to": "15085:81121FAB0",
+          "amount": "498.75 US Dollar",
+          "usd": "498.75",
+          "format": "ACH"
+        },
+        {
+          "time": "2022-09-09 18:14",
+          "from": "225454:80974CBF0",
+          "to": "15085:81121FAB0",
+          "amount": "10,586.64 US Dollar",
+          "usd": "10,586.64",
+          "format": "ACH"
+        },
+        {
+          "time": "2022-09-09 19:45",
+          "from": "12803:80C815B70",
+          "to": "15085:81121FAB0",
+          "amount": "11,932.17 US Dollar",
+          "usd": "11,932.17",
+          "format": "ACH"
+        },
+        {
+          "time": "2022-09-09 20:06",
+          "from": "70:100428660",
+          "to": "15085:81121FAB0",
+          "amount": "277.43 US Dollar",
+          "usd": "277.43",
+          "format": "Cheque"
+        },
+        {
+          "time": "2022-09-09 20:17",
+          "from": "70:100428660",
+          "to": "15085:81121FAB0",
+          "amount": "381.62 US Dollar",
+          "usd": "381.62",
+          "format": "Credit Card"
+        }
+      ]
+    },
+    "first_payment_between_accounts": true,
+    "top_shap": [
+      {
+        "feature": "payment_format",
+        "value": "ACH",
+        "shap": 5.23,
+        "meaning": "Payment format: ACH, Bitcoin, Cash, Cheque, Credit Card, Reinvestment, Wire."
+      },
+      {
+        "feature": "log_amount_usd",
+        "value": "9.18",
+        "shap": 1.72,
+        "meaning": "log(1 + amount paid in USD)."
+      },
+      {
+        "feature": "is_new_counterparty",
+        "value": "1",
+        "shap": 1.7,
+        "meaning": "1 if the sender never paid this receiver before."
+      },
+      {
+        "feature": "receiver_distinct_senders",
+        "value": "11",
+        "shap": 1.27,
+        "meaning": "Distinct accounts that paid the receiver before this transaction (since data start)."
+      },
+      {
+        "feature": "receiver_in_count_7d",
+        "value": "22",
+        "shap": 0.49,
+        "meaning": "Receiver's incoming transactions in the previous 7d."
+      }
+    ],
+    "evaluation_only": {
+      "is_laundering": 1,
+      "pattern": "SCATTER-GATHER",
+      "attempt": 204
+    },
+    "linked_alerts": [
+      5,
+      6,
+      11,
+      14,
+      16,
+      19,
+      20
+    ]
+  },
+  {
+    "rank": 16,
+    "tx_id": 3035808,
+    "score": 0.9977,
+    "transaction": {
+      "time": "2022-09-10 12:19",
+      "format": "ACH",
+      "amount_paid": "12,843.25 US Dollar",
+      "amount_received": "12,843.25 US Dollar",
+      "usd": 12843.25
+    },
+    "sender": {
+      "account": "147241:812A129E0",
+      "bank": "First Bank of the Valley",
+      "entity": "Partnership (800DA32D0)",
+      "out_24h": "0 txns, USD 0.00",
+      "out_7d": "0 txns, USD 0.00",
+      "distinct_receivers_before": 1,
+      "recent_outgoing": [
+        {
+          "time": "2022-09-01 04:19",
+          "from": "147241:812A129E0",
+          "to": "147241:812A129E0",
+          "amount": "2,921.71 US Dollar",
+          "usd": "2,921.71",
+          "format": "Reinvestment"
+        },
+        {
+          "time": "2022-09-01 20:48",
+          "from": "147241:812A129E0",
+          "to": "147241:812A129E0",
+          "amount": "12.98 US Dollar",
+          "usd": "12.98",
+          "format": "Reinvestment"
+        }
+      ]
+    },
+    "receiver": {
+      "account": "15085:81121FAB0",
+      "bank": "National Bank of Laramie",
+      "entity": "Sole Proprietorship (8004369E0)",
+      "in_24h": "11 txns, USD 89,103.34",
+      "in_7d": "26 txns, USD 6,892,708.49",
+      "distinct_senders_before": 15,
+      "recent_incoming": [
+        {
+          "time": "2022-09-09 20:17",
+          "from": "70:100428660",
+          "to": "15085:81121FAB0",
+          "amount": "381.62 US Dollar",
+          "usd": "381.62",
+          "format": "Credit Card"
+        },
+        {
+          "time": "2022-09-10 05:37",
+          "from": "13327:8021BC810",
+          "to": "15085:81121FAB0",
+          "amount": "9,719.50 US Dollar",
+          "usd": "9,719.50",
+          "format": "ACH"
+        },
+        {
+          "time": "2022-09-10 07:57",
+          "from": "21615:80B0F1830",
+          "to": "15085:81121FAB0",
+          "amount": "16,280.79 US Dollar",
+          "usd": "16,280.79",
+          "format": "ACH"
+        },
+        {
+          "time": "2022-09-10 09:45",
+          "from": "3149:80156DE70",
+          "to": "15085:81121FAB0",
+          "amount": "16,530.28 US Dollar",
+          "usd": "16,530.28",
+          "format": "ACH"
+        },
+        {
+          "time": "2022-09-10 10:20",
+          "from": "228054:80A49BA50",
+          "to": "15085:81121FAB0",
+          "amount": "5,814.03 US Dollar",
+          "usd": "5,814.03",
+          "format": "ACH"
+        }
+      ]
+    },
+    "first_payment_between_accounts": true,
+    "top_shap": [
+      {
+        "feature": "payment_format",
+        "value": "ACH",
+        "shap": 4.55,
+        "meaning": "Payment format: ACH, Bitcoin, Cash, Cheque, Credit Card, Reinvestment, Wire."
+      },
+      {
+        "feature": "log_amount_usd",
+        "value": "9.46",
+        "shap": 2.43,
+        "meaning": "log(1 + amount paid in USD)."
+      },
+      {
+        "feature": "is_new_counterparty",
+        "value": "1",
+        "shap": 1.45,
+        "meaning": "1 if the sender never paid this receiver before."
+      },
+      {
+        "feature": "receiver_distinct_senders",
+        "value": "15",
+        "shap": 1.36,
+        "meaning": "Distinct accounts that paid the receiver before this transaction (since data start)."
+      },
+      {
+        "feature": "receiver_in_count_1h",
+        "value": "0",
+        "shap": 0.61,
+        "meaning": "Receiver's incoming transactions in the previous 1h."
+      }
+    ],
+    "evaluation_only": {
+      "is_laundering": 1,
+      "pattern": "SCATTER-GATHER",
+      "attempt": 204
+    },
+    "linked_alerts": [
+      5,
+      6,
+      11,
+      14,
+      15,
+      19,
+      20
+    ]
+  },
+  {
+    "rank": 17,
+    "tx_id": 2825567,
+    "score": 0.9977,
+    "transaction": {
+      "time": "2022-09-09 18:59",
+      "format": "ACH",
+      "amount_paid": "11,521.69 Euro",
+      "amount_received": "11,521.69 Euro",
+      "usd": 13500.93
+    },
+    "sender": {
+      "account": "11:80012AE10",
+      "bank": "Finland Bank #0",
+      "entity": "Corporation (800616FA0)",
+      "out_24h": "3 txns, USD 240.90",
+      "out_7d": "19 txns, USD 1,574.87",
+      "distinct_receivers_before": 2,
+      "recent_outgoing": [
+        {
+          "time": "2022-09-07 15:04",
+          "from": "11:80012AE10",
+          "to": "20:8001B7DB0",
+          "amount": "203.76 Euro",
+          "usd": "238.76",
+          "format": "Cheque"
+        },
+        {
+          "time": "2022-09-07 15:12",
+          "from": "11:80012AE10",
+          "to": "20:8001B7DB0",
+          "amount": "1.72 Euro",
+          "usd": "2.02",
+          "format": "Credit Card"
+        },
+        {
+          "time": "2022-09-08 23:10",
+          "from": "11:80012AE10",
+          "to": "20:8001B7DB0",
+          "amount": "1.72 Euro",
+          "usd": "2.02",
+          "format": "Credit Card"
+        },
+        {
+          "time": "2022-09-08 23:21",
+          "from": "11:80012AE10",
+          "to": "20:8001B7DB0",
+          "amount": "0.10 Euro",
+          "usd": "0.12",
+          "format": "ACH"
+        },
+        {
+          "time": "2022-09-08 23:22",
+          "from": "11:80012AE10",
+          "to": "20:8001B7DB0",
+          "amount": "203.76 Euro",
+          "usd": "238.76",
+          "format": "Cheque"
+        }
+      ]
+    },
+    "receiver": {
+      "account": "410:80098DC70",
+      "bank": "Germany Bank #126",
+      "entity": "Partnership (80095D270)",
+      "in_24h": "3 txns, USD 6,814.24",
+      "in_7d": "14 txns, USD 115,529.26",
+      "distinct_senders_before": 14,
+      "recent_incoming": [
+        {
+          "time": "2022-09-08 16:41",
+          "from": "11318:80081F5E0",
+          "to": "410:80098DC70",
+          "amount": "6,357.09 Euro",
+          "usd": "7,449.13",
+          "format": "ACH"
+        },
+        {
+          "time": "2022-09-08 17:12",
+          "from": "11318:800949570",
+          "to": "410:80098DC70",
+          "amount": "7,528.06 Euro",
+          "usd": "8,821.26",
+          "format": "ACH"
+        },
+        {
+          "time": "2022-09-08 18:59",
+          "from": "1292:8003ED970",
+          "to": "410:80098DC70",
+          "amount": "4,996.37 Euro",
+          "usd": "5,854.66",
+          "format": "ACH"
+        },
+        {
+          "time": "2022-09-09 03:49",
+          "from": "31630:800978270",
+          "to": "410:80098DC70",
+          "amount": "72.37 Euro",
+          "usd": "84.80",
+          "format": "Credit Card"
+        },
+        {
+          "time": "2022-09-09 14:25",
+          "from": "1490:80029E4F0",
+          "to": "410:80098DC70",
+          "amount": "746.53 Euro",
+          "usd": "874.77",
+          "format": "ACH"
+        }
+      ]
+    },
+    "first_payment_between_accounts": true,
+    "top_shap": [
+      {
+        "feature": "payment_format",
+        "value": "ACH",
+        "shap": 4.89,
+        "meaning": "Payment format: ACH, Bitcoin, Cash, Cheque, Credit Card, Reinvestment, Wire."
+      },
+      {
+        "feature": "log_amount_usd",
+        "value": "9.51",
+        "shap": 2.36,
+        "meaning": "log(1 + amount paid in USD)."
+      },
+      {
+        "feature": "is_new_counterparty",
+        "value": "1",
+        "shap": 1.93,
+        "meaning": "1 if the sender never paid this receiver before."
+      },
+      {
+        "feature": "receiver_distinct_senders",
+        "value": "14",
+        "shap": 1.33,
+        "meaning": "Distinct accounts that paid the receiver before this transaction (since data start)."
+      },
+      {
+        "feature": "receiver_in_count_1h",
+        "value": "0",
+        "shap": 0.43,
+        "meaning": "Receiver's incoming transactions in the previous 1h."
+      }
+    ],
+    "evaluation_only": {
+      "is_laundering": 1,
+      "pattern": "FAN-IN",
+      "attempt": 186
+    },
+    "linked_alerts": []
+  },
+  {
+    "rank": 18,
+    "tx_id": 3326804,
+    "score": 0.9977,
+    "transaction": {
+      "time": "2022-09-10 12:25",
+      "format": "ACH",
+      "amount_paid": "16,318.21 US Dollar",
+      "amount_received": "16,318.21 US Dollar",
+      "usd": 16318.21
+    },
+    "sender": {
+      "account": "10:801998160",
+      "bank": "National Bank of Laramie",
+      "entity": "Sole Proprietorship (800070CD0)",
+      "out_24h": "0 txns, USD 0.00",
+      "out_7d": "1 txns, USD 2,264.74",
+      "distinct_receivers_before": 3,
+      "recent_outgoing": [
+        {
+          "time": "2022-09-01 00:06",
+          "from": "10:801998160",
+          "to": "10:801998160",
+          "amount": "22.25 US Dollar",
+          "usd": "22.25",
+          "format": "Reinvestment"
+        },
+        {
+          "time": "2022-09-01 13:07",
+          "from": "10:801998160",
+          "to": "12:8024A24D0",
+          "amount": "2,697.17 US Dollar",
+          "usd": "2,697.17",
+          "format": "Cheque"
+        },
+        {
+          "time": "2022-09-01 13:13",
+          "from": "10:801998160",
+          "to": "12:8024A24D0",
+          "amount": "3,055.72 US Dollar",
+          "usd": "3,055.72",
+          "format": "Credit Card"
+        },
+        {
+          "time": "2022-09-01 18:12",
+          "from": "10:801998160",
+          "to": "10:801998160",
+          "amount": "309,133.25 US Dollar",
+          "usd": "309,133.25",
+          "format": "Reinvestment"
+        },
+        {
+          "time": "2022-09-06 09:50",
+          "from": "10:801998160",
+          "to": "22828:801998250",
+          "amount": "2,264.74 US Dollar",
+          "usd": "2,264.74",
+          "format": "ACH"
+        }
+      ]
+    },
+    "receiver": {
+      "account": "908:801A655B0",
+      "bank": "Plandor Savings Bank",
+      "entity": "Sole Proprietorship (800EC4C60)",
+      "in_24h": "4 txns, USD 31,571.61",
+      "in_7d": "9 txns, USD 66,427.00",
+      "distinct_senders_before": 8,
+      "recent_incoming": [
+        {
+          "time": "2022-09-09 08:47",
+          "from": "11157:8010D6C80",
+          "to": "908:801A655B0",
+          "amount": "4,352.24 US Dollar",
+          "usd": "4,352.24",
+          "format": "ACH"
+        },
+        {
+          "time": "2022-09-09 13:36",
+          "from": "32646:801A65420",
+          "to": "908:801A655B0",
+          "amount": "94.20 US Dollar",
+          "usd": "94.20",
+          "format": "ACH"
+        },
+        {
+          "time": "2022-09-09 17:38",
+          "from": "1490:8018B5A10",
+          "to": "908:801A655B0",
+          "amount": "4,000.42 US Dollar",
+          "usd": "4,000.42",
+          "format": "ACH"
+        },
+        {
+          "time": "2022-09-09 19:53",
+          "from": "1299:801EF79E0",
+          "to": "908:801A655B0",
+          "amount": "15,480.79 US Dollar",
+          "usd": "15,480.79",
+          "format": "ACH"
+        },
+        {
+          "time": "2022-09-09 21:54",
+          "from": "1292:800473820",
+          "to": "908:801A655B0",
+          "amount": "11,996.20 US Dollar",
+          "usd": "11,996.20",
+          "format": "ACH"
+        }
+      ]
+    },
+    "first_payment_between_accounts": true,
+    "top_shap": [
+      {
+        "feature": "payment_format",
+        "value": "ACH",
+        "shap": 4.52,
+        "meaning": "Payment format: ACH, Bitcoin, Cash, Cheque, Credit Card, Reinvestment, Wire."
+      },
+      {
+        "feature": "log_amount_usd",
+        "value": "9.70",
+        "shap": 2.29,
+        "meaning": "log(1 + amount paid in USD)."
+      },
+      {
+        "feature": "is_new_counterparty",
+        "value": "1",
+        "shap": 1.68,
+        "meaning": "1 if the sender never paid this receiver before."
+      },
+      {
+        "feature": "receiver_distinct_senders",
+        "value": "8",
+        "shap": 1.26,
+        "meaning": "Distinct accounts that paid the receiver before this transaction (since data start)."
+      },
+      {
+        "feature": "receiver_in_count_1h",
+        "value": "0",
+        "shap": 0.74,
+        "meaning": "Receiver's incoming transactions in the previous 1h."
+      }
+    ],
+    "evaluation_only": {
+      "is_laundering": 1,
+      "pattern": "SCATTER-GATHER",
+      "attempt": 227
+    },
+    "linked_alerts": []
+  },
+  {
+    "rank": 19,
+    "tx_id": 3035799,
+    "score": 0.9977,
+    "transaction": {
+      "time": "2022-09-10 07:57",
+      "format": "ACH",
+      "amount_paid": "16,280.79 US Dollar",
+      "amount_received": "16,280.79 US Dollar",
+      "usd": 16280.79
+    },
+    "sender": {
+      "account": "21615:80B0F1830",
+      "bank": "China Bank #340",
+      "entity": "Partnership (8009A8F60)",
+      "out_24h": "0 txns, USD 0.00",
+      "out_7d": "0 txns, USD 0.00",
+      "distinct_receivers_before": 1,
+      "recent_outgoing": [
+        {
+          "time": "2022-09-01 00:17",
+          "from": "21615:80B0F1830",
+          "to": "21615:80B0F1830",
+          "amount": "160.61 Yuan",
+          "usd": "23.98",
+          "format": "Reinvestment"
+        },
+        {
+          "time": "2022-09-01 14:04",
+          "from": "21615:80B0F1830",
+          "to": "21615:80B0F1830",
+          "amount": "11,667.42 Yuan",
+          "usd": "1,742.03",
+          "format": "Reinvestment"
+        }
+      ]
+    },
+    "receiver": {
+      "account": "15085:81121FAB0",
+      "bank": "National Bank of Laramie",
+      "entity": "Sole Proprietorship (8004369E0)",
+      "in_24h": "9 txns, USD 64,195.34",
+      "in_7d": "23 txns, USD 6,854,083.39",
+      "distinct_senders_before": 12,
+      "recent_incoming": [
+        {
+          "time": "2022-09-09 18:14",
+          "from": "225454:80974CBF0",
+          "to": "15085:81121FAB0",
+          "amount": "10,586.64 US Dollar",
+          "usd": "10,586.64",
+          "format": "ACH"
+        },
+        {
+          "time": "2022-09-09 19:45",
+          "from": "12803:80C815B70",
+          "to": "15085:81121FAB0",
+          "amount": "11,932.17 US Dollar",
+          "usd": "11,932.17",
+          "format": "ACH"
+        },
+        {
+          "time": "2022-09-09 20:06",
+          "from": "70:100428660",
+          "to": "15085:81121FAB0",
+          "amount": "277.43 US Dollar",
+          "usd": "277.43",
+          "format": "Cheque"
+        },
+        {
+          "time": "2022-09-09 20:17",
+          "from": "70:100428660",
+          "to": "15085:81121FAB0",
+          "amount": "381.62 US Dollar",
+          "usd": "381.62",
+          "format": "Credit Card"
+        },
+        {
+          "time": "2022-09-10 05:37",
+          "from": "13327:8021BC810",
+          "to": "15085:81121FAB0",
+          "amount": "9,719.50 US Dollar",
+          "usd": "9,719.50",
+          "format": "ACH"
+        }
+      ]
+    },
+    "first_payment_between_accounts": true,
+    "top_shap": [
+      {
+        "feature": "payment_format",
+        "value": "ACH",
+        "shap": 4.49,
+        "meaning": "Payment format: ACH, Bitcoin, Cash, Cheque, Credit Card, Reinvestment, Wire."
+      },
+      {
+        "feature": "log_amount_usd",
+        "value": "9.70",
+        "shap": 2.43,
+        "meaning": "log(1 + amount paid in USD)."
+      },
+      {
+        "feature": "is_new_counterparty",
+        "value": "1",
+        "shap": 1.47,
+        "meaning": "1 if the sender never paid this receiver before."
+      },
+      {
+        "feature": "receiver_distinct_senders",
+        "value": "12",
+        "shap": 1.35,
+        "meaning": "Distinct accounts that paid the receiver before this transaction (since data start)."
+      },
+      {
+        "feature": "receiver_in_count_1h",
+        "value": "0",
+        "shap": 0.61,
+        "meaning": "Receiver's incoming transactions in the previous 1h."
+      }
+    ],
+    "evaluation_only": {
+      "is_laundering": 1,
+      "pattern": "SCATTER-GATHER",
+      "attempt": 204
+    },
+    "linked_alerts": [
+      5,
+      6,
+      11,
+      14,
+      15,
+      16,
+      20
+    ]
+  },
+  {
+    "rank": 20,
+    "tx_id": 3035780,
+    "score": 0.9977,
+    "transaction": {
+      "time": "2022-09-09 11:13",
+      "format": "ACH",
+      "amount_paid": "13,717.10 US Dollar",
+      "amount_received": "13,717.10 US Dollar",
+      "usd": 13717.1
+    },
+    "sender": {
+      "account": "4403:802555EE0",
+      "bank": "Spruce Trust Bank",
+      "entity": "Corporation (80029BB80)",
+      "out_24h": "2 txns, USD 304.28",
+      "out_7d": "38 txns, USD 218,386.22",
+      "distinct_receivers_before": 4,
+      "recent_outgoing": [
+        {
+          "time": "2022-09-08 08:22",
+          "from": "4403:802555EE0",
+          "to": "22828:802BFD650",
+          "amount": "21,386.69 US Dollar",
+          "usd": "21,386.69",
+          "format": "Credit Card"
+        },
+        {
+          "time": "2022-09-08 10:57",
+          "from": "4403:802555EE0",
+          "to": "3242:80D45B1C0",
+          "amount": "7,646.81 US Dollar",
+          "usd": "7,646.81",
+          "format": "Cheque"
+        },
+        {
+          "time": "2022-09-08 10:57",
+          "from": "4403:802555EE0",
+          "to": "3242:80D45B1C0",
+          "amount": "1,600.54 US Dollar",
+          "usd": "1,600.54",
+          "format": "Wire"
+        },
+        {
+          "time": "2022-09-08 12:13",
+          "from": "4403:802555EE0",
+          "to": "22736:8031EDE20",
+          "amount": "165.03 US Dollar",
+          "usd": "165.03",
+          "format": "Cheque"
+        },
+        {
+          "time": "2022-09-08 12:14",
+          "from": "4403:802555EE0",
+          "to": "22736:8031EDE20",
+          "amount": "139.25 US Dollar",
+          "usd": "139.25",
+          "format": "Credit Card"
+        }
+      ]
+    },
+    "receiver": {
+      "account": "15085:81121FAB0",
+      "bank": "National Bank of Laramie",
+      "entity": "Sole Proprietorship (8004369E0)",
+      "in_24h": "5 txns, USD 11,322.58",
+      "in_7d": "18 txns, USD 6,794,981.61",
+      "distinct_senders_before": 6,
+      "recent_incoming": [
+        {
+          "time": "2022-09-08 12:40",
+          "from": "2591:801A8B2F0",
+          "to": "15085:81121FAB0",
+          "amount": "2,453.56 US Dollar",
+          "usd": "2,453.56",
+          "format": "ACH"
+        },
+        {
+          "time": "2022-09-08 17:18",
+          "from": "138101:80ED28100",
+          "to": "15085:81121FAB0",
+          "amount": "1,600.85 US Dollar",
+          "usd": "1,600.85",
+          "format": "Credit Card"
+        },
+        {
+          "time": "2022-09-08 17:20",
+          "from": "138101:80ED28100",
+          "to": "15085:81121FAB0",
+          "amount": "2,833.66 US Dollar",
+          "usd": "2,833.66",
+          "format": "Cheque"
+        },
+        {
+          "time": "2022-09-09 00:04",
+          "from": "138101:80ED28100",
+          "to": "15085:81121FAB0",
+          "amount": "2,833.66 US Dollar",
+          "usd": "2,833.66",
+          "format": "Cheque"
+        },
+        {
+          "time": "2022-09-09 00:16",
+          "from": "138101:80ED28100",
+          "to": "15085:81121FAB0",
+          "amount": "1,600.85 US Dollar",
+          "usd": "1,600.85",
+          "format": "Credit Card"
+        }
+      ]
+    },
+    "first_payment_between_accounts": true,
+    "top_shap": [
+      {
+        "feature": "payment_format",
+        "value": "ACH",
+        "shap": 4.99,
+        "meaning": "Payment format: ACH, Bitcoin, Cash, Cheque, Credit Card, Reinvestment, Wire."
+      },
+      {
+        "feature": "log_amount_usd",
+        "value": "9.53",
+        "shap": 1.97,
+        "meaning": "log(1 + amount paid in USD)."
+      },
+      {
+        "feature": "is_new_counterparty",
+        "value": "1",
+        "shap": 1.92,
+        "meaning": "1 if the sender never paid this receiver before."
+      },
+      {
+        "feature": "receiver_distinct_senders",
+        "value": "6",
+        "shap": 1.05,
+        "meaning": "Distinct accounts that paid the receiver before this transaction (since data start)."
+      },
+      {
+        "feature": "receiver_in_count_1h",
+        "value": "0",
+        "shap": 0.45,
+        "meaning": "Receiver's incoming transactions in the previous 1h."
+      }
+    ],
+    "evaluation_only": {
+      "is_laundering": 1,
+      "pattern": "SCATTER-GATHER",
+      "attempt": 204
+    },
+    "linked_alerts": [
+      5,
+      6,
+      11,
+      14,
+      15,
+      16,
+      19
+    ]
+  }
+]
